@@ -13,6 +13,10 @@ CVE-2026-112949 and CVE-2026-112950 in `@vitest/mocker`. The
 dependency on a patched release for CVE-2026-111771. Keep these constraints when
 refreshing the lockfile.
 
+The `terser` override replaces Angular's pinned vulnerable version with a
+patched 5.x release for CVE-2026-140012. Keep it until Angular's build tooling
+uses a patched version.
+
 The SockJS-scoped `uuid` override pins 11.1.1, the first release fixing
 GHSA-w5hq-g745-h8pq. It retains the CommonJS `require('uuid').v4()` API used by
 SockJS; UUID 12 and newer are ESM-only. This fixes the Angular build tooling's
