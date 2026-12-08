@@ -25,6 +25,10 @@ builders. Keep the override until SockJS updates its UUID dependency or the
 legacy webpack tooling is removed. The lockfile also keeps `ip-address` at
 10.7.4 or newer to fix GHSA-rxp7-6hxx-x8q5.
 
+The `websocket-driver` override keeps SockJS and faye-websocket on 0.8.3 or
+newer to fix GHSA-v36f-rjg3-3v46 and related denial-of-service vulnerabilities.
+Keep it until SockJS accepts a patched version or the legacy tooling is removed.
+
 Validate dependency updates with `npm ci`, `npm run build`,
 `npm test -- --watch=false`, and `npm audit`.
 
