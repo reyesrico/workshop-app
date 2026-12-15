@@ -29,11 +29,6 @@ The `websocket-driver` override keeps SockJS and faye-websocket on 0.8.3 or
 newer to fix GHSA-v36f-rjg3-3v46 and related denial-of-service vulnerabilities.
 Keep it until SockJS accepts a patched version or the legacy tooling is removed.
 
-The `css-what` override keeps Angular's build tooling on 8.1.0 or newer to fix
-CVE-2026-141401 and related denial-of-service vulnerabilities. This ESM-only
-release requires Node.js 20.19 or newer. Keep the override until the build
-tooling accepts a patched release.
-
 Validate dependency updates with `npm ci`, `npm run build`,
 `npm test -- --watch=false`, and `npm audit`.
 
