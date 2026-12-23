@@ -17,6 +17,13 @@ The `terser` override replaces Angular's pinned vulnerable version with a
 patched 5.x release for CVE-2026-140012. Keep it until Angular's build tooling
 uses a patched version.
 
+The `postcss-selector-parser` override requires 7.2.1 or newer to fix
+CVE-2026-144684. The `domutils` override requires 4.1.2 or newer to fix
+CVE-2026-145168 and related denial-of-service vulnerabilities. The companion
+`beasties` override updates Angular's critical-CSS tooling to 0.5.7 or newer,
+which supports the ESM-only DOM dependency chain used by patched `domutils`.
+Keep these overrides until Angular's build tooling uses patched dependencies.
+
 The SockJS-scoped `uuid` override pins 11.1.1, the first release fixing
 GHSA-w5hq-g745-h8pq. It retains the CommonJS `require('uuid').v4()` API used by
 SockJS; UUID 12 and newer are ESM-only. This fixes the Angular build tooling's
